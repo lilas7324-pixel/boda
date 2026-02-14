@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Invitacion Evento//ES
+BEGIN:VEVENT
+UID:nuestra-boda-anel-azael-02052026@tuevento.com
+DTSTAMP:20260213T120000Z
+DTSTART:20260502T200000Z
+DTEND:20260503T040000Z
+SUMMARY:Nuestra Boda - Anel & Azael
+DESCRIPTION:Únete a nuestra celebración de amor y vuélvete inolvidable con nosotros. Link de Google Maps: https://maps.app.goo.gl/4wzdNTWvNAVjw8Ge8
+LOCATION:Salón Primavera, Ciudad de México
+END:VEVENT
+END:VCALENDAR
